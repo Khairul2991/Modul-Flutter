@@ -59,3 +59,46 @@ firebase-adminsdk-*.json
 # Environment variables
 .env
 .env.production
+
+# Build outputs
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/Runner.xcworkspace/
+
+# Android specific
+android/.gradle/
+android/app/build/
+android/app/outputs/
+android/local.properties
+android/.idea/
+
+# macOS specific
+macos/Flutter/ephemeral/
+macos/Flutter/Flutter.framework/
+macos/Flutter/Flutter.podspec
+macos/Pods/
+macos/Podfile.lock
+macos/.symlinks/
+macos/DerivedData/
+
+# Windows specific
+windows/flutter/generated_plugin_registrant.cc
+
+# Linux specific
+linux/flutter/generated_plugin_registrant.cc
+
+# Web specific
+web/.dart_tool/
+web/.packages
+
+# Generated files
+*.lock
+*.tmp
+
+# Crash reports
+crashlytics/
+
+.packages
