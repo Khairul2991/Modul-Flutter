@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import '../l10n/app_localizations.dart';
 import '../settings/language_dropdown.dart';
+import 'chart_page.dart';
 import 'login_page.dart';
 import 'package:http/http.dart' as http;
 
@@ -128,8 +129,15 @@ class _DashboardState extends State<Dashboard> {
                     Align(
                       alignment: Alignment.bottomRight,
                       child: TextButton(
-                        onPressed: () {
-                          // aksi saat tombol detail ditekan
+                        onPressed: () async {
+                          await Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => ChartPage(
+                                waterMeterId: meter['id'],
+                              ),
+                            ),
+                          );
                         },
                         style: TextButton.styleFrom(
                           padding: const EdgeInsets.symmetric(vertical: 0, horizontal: 4),
